@@ -1,0 +1,5 @@
+Poné acá:
+- portada.jpg  (la tarjeta del carrusel)
+- 1.jpg, 2.jpg, 3.jpg...  (las imágenes de adentro del case, en orden)
+También sirven .png o .webp. Máximo 1600 px de ancho.
+Podés borrar este archivo cuando pongas las fotos.

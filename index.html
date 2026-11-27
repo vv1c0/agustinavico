@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agustina · Creativa publicitaria</title>
+  <meta name="description" content="Portfolio de Agustina, creativa publicitaria. Presentado por Charo, su dupla y directora de arte.">
+  <meta property="og:title" content="Agustina · Creativa publicitaria">
+  <meta property="og:description" content="Las ideas son suyas. Los créditos, de Charo.">
+  <meta property="og:image" content="img/charo-sentada.webp">
+  <meta name="theme-color" content="#301728">
+  <link rel="icon" href="img/pata.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="nav">
+    <a href="#inicio" class="nav__logo">Agustina <span>· Creativa publicitaria</span></a>
+    <nav class="nav__links" aria-label="Secciones">
+      <a href="#trabajos">Trabajos</a>
+      <a href="#por-que">¿Por qué te cuento esto?</a>
+      <a href="#adoptala">Adoptala</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. INTRO -->
+    <section id="inicio" class="intro">
+      <div class="intro__charo">
+        <img src="img/charo-sentada.webp" alt="Charo, una caniche color crema, sentada como una persona" class="sticker charo-wiggle" width="682" height="885">
+      </div>
+      <div class="bubble" aria-live="polite">
+        <p class="bubble__text" id="bubble-text"
+           data-lines="Hola, soy Charo. Ella es Agustina, mi dupla.|Las ideas son suyas. Los créditos, míos.|Seguime."></p>
+      </div>
+      <a href="#trabajos" class="follow">
+        <span class="follow__paws" aria-hidden="true">
+          <i class="paw-icon"></i><i class="paw-icon"></i><i class="paw-icon"></i>
+        </span>
+        Seguime ↓
+      </a>
+    </section>
+
+    <!-- 2. TRABAJOS -->
+    <section id="trabajos" class="works">
+      <div class="section-head">
+        <h2>Trabajos</h2>
+        <div class="works__arrows">
+          <button class="arrow" id="prev" aria-label="Trabajo anterior">←</button>
+          <button class="arrow" id="next" aria-label="Trabajo siguiente">→</button>
+        </div>
+      </div>
+      <div class="carousel" id="carousel" tabindex="0" aria-label="Carrusel de trabajos"></div>
+    </section>
+
+    <!-- 3. ¿POR QUÉ TE CUENTO ESTO? -->
+    <section id="por-que" class="why">
+      <div class="section-head"><h2>¿Por qué te cuento esto?</h2></div>
+      <div class="flip-grid">
+        <button class="flip" aria-pressed="false">
+          <span class="flip__inner">
+            <span class="flip__front">Me mudé a 4 provincias y a más de 8 casas.<i class="paw-icon flip__hint" aria-hidden="true"></i></span>
+            <span class="flip__back"><small>¿Por qué te cuento esto?</small>Porque me adapto rápido. A todo.</span>
+          </span>
+        </button>
+        <button class="flip" aria-pressed="false">
+          <span class="flip__inner">
+            <span class="flip__front">Soy ayudante en la facultad.<i class="paw-icon flip__hint" aria-hidden="true"></i></span>
+            <span class="flip__back"><small>¿Por qué te cuento esto?</small>Porque doy feedback con criterio (y sé recibirlo).</span>
+          </span>
+        </button>
+        <button class="flip" aria-pressed="false">
+          <span class="flip__inner">
+            <span class="flip__front">Soy ayudante de producción.<i class="paw-icon flip__hint" aria-hidden="true"></i></span>
+            <span class="flip__back"><small>¿Por qué te cuento esto?</small>Porque cuando algo no sale, lo resuelvo igual. Y de forma creativa.</span>
+          </span>
+        </button>
+        <button class="flip" aria-pressed="false">
+          <span class="flip__inner">
+            <span class="flip__front">Soy muy sincera.<i class="paw-icon flip__hint" aria-hidden="true"></i></span>
+            <span class="flip__back"><small>¿Por qué te cuento esto?</small>Porque prefiero un "esto no va" a tiempo que un "y bueno" en la presentación.</span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 4. ADOPTALA -->
+    <section id="adoptala" class="adopt">
+      <div class="card-adopt">
+        <p class="card-adopt__tag">🐾 En búsqueda de adopción responsable</p>
+        <div class="card-adopt__body">
+          <img src="img/agustina.jpg" alt="Foto de Agustina" class="card-adopt__photo" onerror="this.remove()">
+          <dl>
+            <div><dt>Nombre</dt><dd>Agustina (responde a "Vico")</dd></div>
+            <div><dt>Raza</dt><dd>Creativa publicitaria</dd></div>
+            <div><dt>Carácter</dt><dd>Sociable, con un poco de ansiedad por separación. Se adapta rápido y se lleva bien con otras duplas</dd></div>
+            <div><dt>Vacunas al día</dt><dd>Premiere, Illustrator, Claude</dd></div>
+            <div><dt>Necesita</dt><dd>mate, buen sueño y tocar pasto</dd></div>
+          </dl>
+        </div>
+        <a class="btn" id="btn-adopt" href="#" target="_blank" rel="noopener">Quiero adoptarla</a>
+        <p class="card-adopt__small">
+          <a id="link-mail" href="#"></a>
+          <a id="link-cv" href="#" download>Descargar CV</a>
+        </p>
+      </div>
+      <figure class="adopt__closing">
+        <img src="img/charo-frente.webp" alt="Charo mirando hacia arriba" class="sticker" width="447" height="900" loading="lazy">
+        <figcaption>"Yo ya la adopté. Ahora te toca a vos." <span>— Charo</span></figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="footer">Dirección de arte: Charo. Todo lo demás: Agustina.</footer>
+
+  <!-- Panel de cada case -->
+  <div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="case-title" hidden>
+    <button class="case__close" id="case-close" aria-label="Cerrar">✕</button>
+    <article class="case__content" id="case-content"></article>
+  </div>
+
+  <!-- Cursor pata -->
+  <div class="paw-cursor" id="paw-cursor" aria-hidden="true"><img src="img/pata.png" alt=""></div>
+
+  <script src="trabajos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
