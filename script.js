@@ -23,8 +23,11 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
   const mail = document.getElementById("link-mail");
   if (CONTACTO.mail) { mail.href = "mailto:" + CONTACTO.mail; mail.textContent = CONTACTO.mail; }
   const cv = document.getElementById("link-cv");
-  cv.href = CONTACTO.cv;
-  fetch(CONTACTO.cv, { method: "HEAD" }).then(r => { if (!r.ok) cv.remove(); }).catch(() => {});
+  if (!CONTACTO.cv) cv.remove();
+  else {
+    cv.href = CONTACTO.cv;
+    fetch(CONTACTO.cv, { method: "HEAD" }).then(r => { if (!r.ok) cv.remove(); }).catch(() => {});
+  }
 })();
 
 /* ---------- Carrusel de trabajos ---------- */
@@ -70,6 +73,11 @@ TRABAJOS.forEach((t, i) => {
   info.querySelector(".work__title").textContent = t.titulo;
   info.querySelector(".work__client").textContent = t.cliente;
   card.appendChild(info);
+  if (t.premio) {
+    const p = document.createElement("span");
+    p.className = "award"; p.textContent = "🏆 " + t.premio;
+    info.appendChild(p);
+  }
   if (t.enElHorno) {
     const s = document.createElement("span");
     s.className = "seal"; s.textContent = "En el horno";
@@ -129,14 +137,18 @@ function openCase(i) {
   caseContent.innerHTML = `
     <p class="case__client"></p>
     <h2 class="case__title" id="case-title"></h2>
+    ${t.equipo ? '<p class="case__team"></p>' : ""}
     ${t.enElHorno ? '<span class="seal">En el horno</span>' : ""}
+    ${t.premio ? '<span class="award award--big"></span>' : ""}
     <p class="case__idea"></p>
     <div class="case__media"></div>
     <p class="case__text"></p>
     <div class="case__next"><button class="btn">Siguiente trabajo →</button></div>`;
   caseContent.querySelector(".case__client").textContent = t.cliente;
   caseContent.querySelector(".case__title").textContent = t.titulo;
+  if (t.equipo) caseContent.querySelector(".case__team").textContent = "Con " + t.equipo;
   caseContent.querySelector(".case__idea").textContent = t.idea;
+  if (t.premio) caseContent.querySelector(".award").textContent = "🏆 " + t.premio;
   caseContent.querySelector(".case__text").textContent = t.texto;
   caseContent.querySelector(".case__next button").onclick = () => { openCase(next); caseEl.scrollTo(0, 0); };
 
