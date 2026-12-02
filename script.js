@@ -191,6 +191,22 @@ document.getElementById("case-close").onclick = closeCase;
 document.addEventListener("keydown", e => { if (e.key === "Escape" && !caseEl.hidden) closeCase(); });
 
 /* ---------- Tarjetas que se dan vuelta ---------- */
+// La primera tarjeta "espía" una vez cuando aparece la sección, para mostrar que se dan vuelta
+(function peek() {
+  const first = document.querySelector(".flip");
+  if (!first || reduceMotion || !("IntersectionObserver" in window)) return;
+  const io = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting) {
+      io.disconnect();
+      setTimeout(() => {
+        if (first.getAttribute("aria-pressed") === "true") return;
+        first.classList.add("peek");
+        setTimeout(() => first.classList.remove("peek"), 1700);
+      }, 500);
+    }
+  }, { threshold: 0.6 });
+  io.observe(first);
+})();
 document.querySelectorAll(".flip").forEach(card => {
   card.addEventListener("click", () =>
     card.setAttribute("aria-pressed", card.getAttribute("aria-pressed") === "true" ? "false" : "true"));
@@ -227,4 +243,20 @@ document.querySelectorAll(".flip").forEach(card => {
     setTimeout(() => p.remove(), 1000);
   });
   window.addEventListener("mouseup", () => paw.classList.remove("tap"));
+})();
+
+/* ---------- Chapita: al tocarla se frena y queda el QR ---------- */
+(function chapita() {
+  const btn = document.getElementById("tag-btn");
+  const video = document.getElementById("tag-video");
+  const hint = document.getElementById("tag-hint");
+  if (!btn) return;
+  if (reduceMotion) video.removeAttribute("autoplay");
+  btn.addEventListener("click", () => {
+    const showQR = btn.getAttribute("aria-pressed") !== "true";
+    btn.setAttribute("aria-pressed", showQR ? "true" : "false");
+    btn.setAttribute("aria-label", showQR ? "Volver a girar la chapita" : "Ver el QR de la chapita");
+    hint.textContent = showQR ? "Escaneá y llevame con vos" : "Tocá la chapita";
+    if (showQR) video.pause(); else if (!reduceMotion) video.play().catch(() => {});
+  });
 })();

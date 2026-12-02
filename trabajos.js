@@ -40,17 +40,6 @@ const TRABAJOS = [
     enElHorno: false
   },
   {
-    carpeta: "track-the-process",
-    titulo: "Track the process",
-    cliente: "Junior Achievement × Strava · Premios Obrar",
-    equipo: "Laureano Rodríguez, dirección de arte",
-    premio: "",
-    idea: "Convertimos tu camino laboral en progreso visible.",
-    texto: "En el deporte cada entrenamiento suma y se nota, pero cuando buscás tu primer trabajo sin experiencia, parece que nada cuenta hasta que conseguís uno. Por eso Junior Achievement se une a Strava para lanzar Workflow, una actividad que registra cada paso del proceso (un curso, un CV, una entrevista) y las habilidades blandas que vas sumando, y lo convierte en un recorrido visible para compartir con la comunidad.",
-    video: "https://youtu.be/YFxQdQySJDA",
-    enElHorno: false
-  },
-  {
     carpeta: "hidden-gum",
     titulo: "Hidden Gum",
     cliente: "Beldent",
@@ -58,17 +47,6 @@ const TRABAJOS = [
     premio: "",
     idea: "Entre tanto chicle sin sabor, escondimos una gema.",
     texto: "Los chicles sin sabor terminan pegados abajo de las mesas, y justo ahí fuimos a presentar el nuevo Beldent de larga duración. Escondimos cientos de packs debajo de los pupitres de las clases más largas, quien tanteaba para dejar su chicle viejo se encontraba con uno nuevo que duraba hasta el final de la clase.",
-    video: "",
-    enElHorno: false
-  },
-  {
-    carpeta: "palito-financiero",
-    titulo: "Palito financiero",
-    cliente: "Palitos de la Selva",
-    equipo: "Paloma Montacuto, dirección de arte",
-    premio: "",
-    idea: "La lluvia de billetes que te enseña a administrarlos.",
-    texto: "Los que crecieron aprendiendo sobre animales con los Palitos hoy gastan todo en noches de botellas caras, y nadie les enseña a administrar la plata. Por eso, en fiestas como la Bresh, la pistola de Palitos de la Selva dispara en plena pista billetes intervenidos con consejos concretos para cuidar las finanzas.",
     video: "",
     enElHorno: false
   },
@@ -81,6 +59,17 @@ const TRABAJOS = [
     idea: "No te ves bien cuando cogés bien.",
     texto: "El lookmaxxing convirtió verse bien en una obsesión: entre las redes, el porno y los estándares, los jóvenes optimizan su físico mientras cada vez tienen menos sexo. Para Tulipán mostramos personas reales en su mejor momento, despeinadas, con papada y cara de placer, porque el sexo no está hecho para verse bien.",
     video: "",
+    enElHorno: false
+  },
+  {
+    carpeta: "track-the-process",
+    titulo: "Track the process",
+    cliente: "Junior Achievement × Strava · Premios Obrar",
+    equipo: "Laureano Rodríguez, dirección de arte",
+    premio: "",
+    idea: "Convertimos tu camino laboral en progreso visible.",
+    texto: "En el deporte cada entrenamiento suma y se nota, pero cuando buscás tu primer trabajo sin experiencia, parece que nada cuenta hasta que conseguís uno. Por eso Junior Achievement se une a Strava para lanzar Workflow, una actividad que registra cada paso del proceso (un curso, un CV, una entrevista) y las habilidades blandas que vas sumando, y lo convierte en un recorrido visible para compartir con la comunidad.",
+    video: "https://youtu.be/YFxQdQySJDA",
     enElHorno: false
   }
 ];

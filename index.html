@@ -59,6 +59,7 @@
     <!-- 3. ¿POR QUÉ TE CUENTO ESTO? -->
     <section id="por-que" class="why">
       <div class="section-head"><h2>¿Por qué te cuento esto?</h2></div>
+      <p class="why__hint">Tocá y te cuento por qué.</p>
       <div class="flip-grid">
         <button class="flip" aria-pressed="false">
           <span class="flip__inner">
@@ -111,6 +112,16 @@
         <img src="img/charo-frente.webp" alt="Charo mirando hacia arriba" class="cutout" width="447" height="900" loading="lazy">
         <figcaption>"Yo ya la adopté. Ahora te toca a vos." <span>— Charo</span></figcaption>
       </figure>
+    </section>
+    <!-- 5. CHAPITA -->
+    <section id="chapita" class="tag">
+      <button class="tag__btn" id="tag-btn" aria-pressed="false" aria-label="Ver el QR de la chapita">
+        <video class="tag__video" id="tag-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+          <source src="img/chapita.mp4" type="video/mp4">
+        </video>
+        <img class="tag__qr" src="img/chapita-qr.png" alt="Chapita de hueso plateada con el QR de la web de Agustina" width="900" height="900" loading="lazy">
+      </button>
+      <p class="tag__hint" id="tag-hint">Tocá la chapita</p>
     </section>
   </main>
 
